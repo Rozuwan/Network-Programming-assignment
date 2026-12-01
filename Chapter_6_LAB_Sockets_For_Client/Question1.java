@@ -29,7 +29,7 @@ public class Question1 {
                 try {
                     socket.close();
                 } catch (IOException ex) {
-
+                    //ignore
                 }
             }
         }
