@@ -3,17 +3,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/Java%20Sockets-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Sockets">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
 Java lab programs covering networking concepts: InetAddress, URL/URI, HTTP, URL connections, TCP/UDP sockets, SSL/TLS, NIO, IP multicast, and RMI.
 
 ---
 
-## Installation & Verification
+<details>
+<summary><h2>Installation & Verification</h2></summary>
 
 ### 1. Install Java (JDK 17 or later)
 
@@ -22,12 +19,6 @@ Java lab programs covering networking concepts: InetAddress, URL/URI, HTTP, URL 
 winget install EclipseAdoptium.Temurin.21.JDK
 ```
 Or download a JDK from [Oracle](https://www.oracle.com/java/technologies/downloads/) / [Adoptium](https://adoptium.net/), run the installer, and tick **"Set JAVA_HOME variable"** and **"Add to PATH"**.
-
-**Linux (Debian/Ubuntu):**
-```bash
-sudo apt update
-sudo apt install default-jdk
-```
 
 **macOS (Homebrew):**
 ```bash
@@ -41,10 +32,9 @@ java -version
 javac -version
 ```
 
-Both commands must print a version and must match (e.g. `javac 21.0.x`). If `javac` is not found, you have a JRE only or `PATH` is not set — install a full JDK and reopen the terminal. On Windows also check:
-```powershell
-echo $env:JAVA_HOME
-```
+Both commands must print a version and must match (e.g. `javac 21.0.x`). If `javac` is not found, you have a JRE only or `PATH` is not set 
+
+</details>
 
 ---
 
@@ -66,7 +56,8 @@ javac *.java
 java ClassName
 ```
 
-### Server / client programs (Chapters 7, 8, 10, 11, 12)
+<details>
+<summary><h2>Server / client programs (Chapters 7, 8, 10, 11, 12)</h2></summary>
 
 Compile once, then open **two terminals** in the same folder and run server and client separately.
 
@@ -84,6 +75,8 @@ Notes:
 - **Chapter 8**: SSL programs load keystore/certificate files from the current folder (`jnp4e.keys`, `clientstore.keys`, `rc.certificate`). These files are **excluded from Git** and must exist locally in `Question1/` and `Question2/` before running. `TufohssClient` connects to an external host (`fohss.tu.edu.np:443`), so it needs internet access; `SecureServer`/`SecureClient` use localhost port `1422`.
 - **Chapter 11**: multicast group `224.0.0.3:8888` — start the receiver first.
 - **Chapter 12**: `Server` creates its own RMI registry on port `1888`; start it before running `Client`. No `rmic` step is needed on modern Java.
+
+</details>
 
 ---
 
@@ -113,10 +106,8 @@ Network-Programming-assignment/
 └── README.md
 ```
 
-Each chapter may also contain an `OUTPUT/` folder with screenshots and local notes.
-
-**Local-only / ignored files (not on GitHub):**
+**Not on GitHub:**
 - `OUTPUT/` screenshots (`*.png`)
 - `*.class` compiled files
-- `*.docx`, `*.pdf`, `downloaded.html`
+- `*.docx`, `*.pdf`
 - `*.keys` keystores and `*.certificate` certificates (Chapter 8)
