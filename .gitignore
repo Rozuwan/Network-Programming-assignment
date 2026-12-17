@@ -2,5 +2,7 @@
 *.docx
 *.pdf
 *.png
+*.keys
+*.certificate
 
 downloaded.html
