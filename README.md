@@ -57,7 +57,7 @@ java ClassName
 ```
 
 <details>
-<summary dir="rtl" align="left"><span dir="ltr"><b>Server / client programs (Chapters 7, 8, 10, 11, 12)</b></span></summary>
+<summary dir="rtl" align="left"><span dir="ltr"><b> Guidelines for (Chapters 7, 8, 10, 11, 12)</b></span></summary>
 
 Compile once, then open **two terminals** in the same folder and run server and client separately.
 
