@@ -10,7 +10,7 @@ Java lab programs covering networking concepts: InetAddress, URL/URI, HTTP, URL 
 ---
 
 <details>
-<summary><h2>Installation & Verification</h2></summary>
+<summary dir="rtl" align="left"><span dir="ltr"><b>Installation &amp; Verification</b></span></summary>
 
 ### 1. Install Java (JDK 17 or later)
 
@@ -57,7 +57,7 @@ java ClassName
 ```
 
 <details>
-<summary><h2>Server / client programs (Chapters 7, 8, 10, 11, 12)</h2></summary>
+<summary dir="rtl" align="left"><span dir="ltr"><b>Server / client programs (Chapters 7, 8, 10, 11, 12)</b></span></summary>
 
 Compile once, then open **two terminals** in the same folder and run server and client separately.
 
